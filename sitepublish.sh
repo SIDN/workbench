@@ -22,7 +22,7 @@ check_rcode() {
 }
 
 #echo "- Cleanup *~"
-#find . -type f -name "*~" | xargs rm
+#find . -type f -name "*~" -delete
 #check_rcode
 
 echo "- Remove the old version"
