@@ -11,7 +11,7 @@
 rm -rf ./output
 rm -rf ./site
 
-find . -type f -name "*~" | xargs rm
+find . -type f -name "*~" -delete
 
 #
 # Run as root
