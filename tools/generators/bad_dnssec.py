@@ -40,7 +40,7 @@ OUTPUT_FILE = "bad_dnssec.db"
 INPUT_DIR = env.INPUT_BASE_PATH + "/bad_dnssec"
 BASE_ZONE = "bad-dnssec.wb.sidnlabs.nl."
 ZONES_DIR = "output/uncompleted"
-SIGNER = env.EXT_TOOLS_PATH + "/ldns-sign-special/ldns-sign-special"
+SIGNER = "ldns-sign-special"
 
 def add_standard_sign_options(zd):
     dname = zd.get("name")
