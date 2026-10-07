@@ -1,4 +1,4 @@
-u#!/bin/bash
+#!/bin/bash
 
 if [[ $EUID -ne 0 ]]; then
   echo "ERROR: You must be a root user. Quitting." 2>&1
