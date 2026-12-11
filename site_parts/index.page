@@ -137,10 +137,12 @@ looking into that.
 We are aware of a number of issues and hope to work on them soon. If you find more,
 just let us know.
 <table>
+<!--
 	<tr>
 		<td>types[-signed].wb.sidnlabs.nl won't AXFR from PowerDNS.</td>
 		<td>Could be a <a href="https://github.com/PowerDNS/pdns/issues/7446">bug in PowerDNS</a> - will investigate further.</td>
 	</tr>
+-->
 <!--
 	<tr>
 		<td>types-signed.wb.sidnlabs.nl has issues./a></td>
@@ -172,14 +174,18 @@ known, working on a solution.</td>
 		<td>Yadifa parses <a href="zones/wildcards-nsec3.wb.sidnlabs.nl.txt">zonefile</a> incorrectly; the TTL is 60 (as in the RRSIG), not 3600.</td>
 		<td>TTL is 60, not 3600 (look carefully at <code>dig +dnssec SOA txt.ent.wildcards-nsec3.wb.sidnlabs.nl @yadifa.sidnlabs.nl</code> to reproduce.</td>
 	</tr>
+<!--
 	<tr>
 		<td><a href="https://workbench.sidnlabs.nl/badzones/nods.bad-dnssec.wb.sidnlabs.nl.txt">nods badzone</a> is not really without a DS as it should be. This is because of a known, but not yet solved bug.</td>
 		<td>We are <a href="https://github.com/SIDN/workbench/commit/648c93047b57fd5d823266ff68d930d05219a457">in the process</a> of fixing this. UPDATE: might be <a href="https://github.com/SIDN/workbench/commit/65a5b6a3b54968ae690024aa4a9f0f0a53ee478d">fixed</a>, now testing.</td>
 	</tr>
+-->
+<!--
 	<tr>
 		<td>Yadifa leaves out NSEC in reply.</td>
 		<td>Reproduce with: <code>dig +dnssec A txt.ent.wildcards-nsec3.wb.sidnlabs.nl @yadifa.sidnlabs.nl</code>.</td>
 	</tr>
+-->
 	<tr>
 		<td>Yadifa tends to crash occasionally.</td>
 		<td><del>A systemd drop-in now automatically restarts it, but this doesn't solve the underlying problem.</del> UPDATE: reported to developers and appearantly fixed in 2.3.9-8497, which we are now testing.</td>
@@ -198,6 +204,12 @@ known, working on a solution.</td>
 that zone. Have to incorporate some of these new types maybe. Will look into
 that soon.</td>
 	</tr>
+<!--
+	<tr>
+		<td>Bind9 refuses to load wb.sidnlabs.nl zone.</td>
+		<td>Due to the use of deprected SHA-1 in wildcards-nsec3.wb.sidnlabs.nl/DS. Not a bug either. See <a href="https://datatracker.ietf.org/doc/rfc9905/">RFC9905</a>. 
+        </td>
+-->
 	<tr>
 		<td>Your issue here?</td>
 		<td>Just let us know!</td>
