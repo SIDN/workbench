@@ -11,12 +11,19 @@ Main |
 <!-- Notifications and (temporary) messages: -->
 <div class="alert">
   <span class="closebtn" onclick="this.parentElement.style.display='none';">&times;</span> 
+  &#9888; Attention:
+<br><br>
+  2026-12-11:
+  The DNS Workbench has been migrated to a new server.
+  However, the DNS Workbench is not very actively maintained these days and may have issues.
+<!--
   Update: 2020-11-12: We have changed the way the bad-dnssec tree works. It is now the zones themselves that have
   the conditions applied (bogus signature, signature expired, etc.). The delegation to such zones used to have the
   condition applied as well, but this is no longer the case. See the DNSSEC validator testing page for more
   information.
   This update also solves the issue of 'unknownalgorithm' zones, which used to result in bogus when validating, 
   and should now correctly get the status 'insecure' instead of 'bogus'.
+-->
 </div>
 <br>
 
