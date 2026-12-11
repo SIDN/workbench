@@ -335,7 +335,7 @@ class Bind9ConfigGenerator(ConfigGenerator):
         return [
             "#rndc reconfig",
             "#rndc reload",
-            "systemctl restart bind9"
+            "systemctl restart named"
         ]
 
 class Bind10ConfigGenerator(ConfigGenerator):
