@@ -27,9 +27,9 @@ options {
 
 	auth-nxdomain no;    # conform to RFC1035
 	notify explicit;
-	listen-on { 94.198.159.39; };
+	listen-on { 145.102.0.175; };
 	#listen-on port 5339 { 127.0.0.1; }; # tijdelijk - moet weg na/tijdens livegang DNS workbench!
-	listen-on-v6 { 2a00:d78:0:712:94:198:159:39; };
+	listen-on-v6 { 2001:67c:e6c:1700::29; };
 
 	server-id "bind9.sidnlabs.nl";
 	hostname "bind9.sidnlabs.nl";
@@ -38,15 +38,15 @@ options {
 	// [NOT ANYMORE - will do that in at the zone level again:] 
 	//                Also notify knot an nsd4 because they slave certain zones, such as types.wb.sidnlabs.nl
 	//also-notify { 
-        //              // 2a00:d78:0:712:94:198:159:26;
-        //              // 94.198.159.26;
-	//	      2a00:d78:0:712:94:198:159:27;
-        //              94.198.159.27;
-	//	      2a00:d78:0:712:94:198:159:33;
-        //              94.198.159.33;
+        //              // 2001:67c:e6c:1700::2c;
+        //              // 145.102.0.178;
+	//	      2001:67c:e6c:1700::2a;
+        //              145.102.0.176;
+	//	      2001:67c:e6c:1700::2b;
+        //              145.102.0.177;
 	//             };
-	notify-source-v6 2a00:d78:0:712:94:198:159:39;
-	notify-source 94.198.159.39;
+	notify-source-v6 2001:67c:e6c:1700::29;
+	notify-source 145.102.0.175;
 
 	// doesn't work - if it had, it would have also required 'zone-statistics yes;' in each zone
 	//statistics-channels {

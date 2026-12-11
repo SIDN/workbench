@@ -55,32 +55,32 @@ Yadifa, because of bugs that made it crash often):
 <ul>
  <li>bind9.sidnlabs.nl (<a href="https://www.isc.org/downloads/bind/">BIND</a> 9.18.39)
     <ul>
-      <li>IPv4: 94.198.159.39</li>
-      <li>IPv6: 2a00:d78::712:94:198:159:39</li>
+      <li>IPv4: 145.102.0.175</li>
+      <li>IPv6: 2001:67c:e6c:1700::29</li>
     </ul>
  </li>
  <li>knot.sidnlabs.nl (<a href="https://www.knot-dns.cz/">Knot</a> 3.3.4)
     <ul>
-      <li>IPv4: 94.198.159.27</li>
-      <li>IPv6: 2a00:d78::712:94:198:159:27</li>
+      <li>IPv4: 145.102.0.176</li>
+      <li>IPv6: 2001:67c:e6c:1700::2a</li>
     </ul>
  </li>
  <li>nsd4.sidnlabs.nl (<a href="https://www.nlnetlabs.nl/projects/nsd/about/">NSD</a> 4.8.0)
     <ul>
-      <li>IPv4: 94.198.159.33</li>
-      <li>IPv6: 2a00:d78::712:94:198:159:33</li>
+      <li>IPv4: 145.102.0.177</li>
+      <li>IPv6: 2001:67c:e6c:1700::2b</li>
     </ul>
  </li>
  <li>powerdns.sidnlabs.nl (<a href="https://www.powerdns.com/">PowerDNS</a> 4.8.3 with SQLite3 backend)
     <ul>
-      <li>IPv4: 94.198.159.26</li>
-      <li>IPv6: 2a00:d78::712:94:198:159:26</li>
+      <li>IPv4: 145.102.0.178</li>
+      <li>IPv6: 2001:67c:e6c:1700::2c</li>
     </ul>
  </li>
  <li>yadifa.sidnlabs.nl (<a href="https://www.yadifa.eu/">Yadifa</a> 2.6.5)
     <ul>
-      <li>IPv4: 94.198.159.28</li>
-      <li>IPv6: 2a00:d78::712:94:198:159:28</li>
+      <li>IPv4: 145.102.0.179</li>
+      <li>IPv6: 2001:67c:e6c:1700::2d</li>
     </ul>
  </li>
 </ul>

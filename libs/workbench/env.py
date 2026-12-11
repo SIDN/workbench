@@ -41,9 +41,9 @@ KEYS_DIR = "%s/output/keys" % BASE_PATH
 # Address list
 # TODO: What about IPv6 ? 
 SERVERS = {
-    "nsd4": "94.198.159.33",
-    "bind9": "94.198.159.39",
-    "knot": "94.198.159.27",
-    "powerdns": "94.198.159.26",
-    "yadifa": "94.198.159.28",
+    "nsd4": "145.102.0.177",
+    "bind9": "145.102.0.175",
+    "knot": "145.102.0.176",
+    "powerdns": "145.102.0.178",
+    "yadifa": "145.102.0.179",
 }

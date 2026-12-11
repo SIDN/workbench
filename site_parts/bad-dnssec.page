@@ -62,7 +62,7 @@ All the addresses point back to this webserver, so if you are using a validating
 <h3>Examples:</h3>
 <pre>
 $ dig +short +cd AAAA bogussig.bad-dnssec.wb.sidnlabs.nl
-2a00:d78:4:503:94:198:159:39
+2001:67c:e6c:1700::29
 
 $ dig +short A bogussig.bad-dnssec.wb.sidnlabs.nl
 
