@@ -79,6 +79,7 @@ update_file bind9 output/servers/bind9/bind9.conf /etc/bind/workbench
 update_file bind9 output/servers/bind9/update.sh /etc/bind/workbench
 cp -a ./powerdns_clean.sql /etc/powerdns
 cp -a ./powerdns_slaves.sql /etc/powerdns
+mkdir -p /etc/powerdns/workbench
 update_file powerdns output/servers/powerdns/powerdns.conf /etc/powerdns/workbench/named-backend.conf
 update_file powerdns output/servers/powerdns/update.sh /etc/powerdns/workbench
 
@@ -95,8 +96,8 @@ update_file yadifa output/servers/yadifa/update.sh /etc/yadifa/workbench
 # change this. Probably port all to the generator tool
 # By convention, all zones are placed in /var/dns-workbench/zones (except for the two rfc3597 zones needed for Yadifa)
 # and the update script in /etc/$nameserver
-rm /var/dns-workbench/rfc3597zones/*
-rm /var/dns-workbench/zones/*
+rm -rf /var/dns-workbench/rfc3597zones/*
+rm -rf /var/dns-workbench/zones/*
 cp -a output/final/* /var/dns-workbench/zones
 check_rcode
 
